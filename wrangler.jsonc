@@ -5,11 +5,16 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "app-template",
-	"main": "src/index.ts",
+	"main": "server/index.ts",
 	"compatibility_date": "2025-12-21",
+	"compatibility_flags": ["nodejs_compat"],
 	"observability": {
-		"enabled": true
-	}
+		"enabled": true,
+	},
+	"assets": {
+		"directory": "./web/dist/",
+		"binding": "ASSETS",
+	},
 	/**
 	 * Smart Placement
 	 * https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement
