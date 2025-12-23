@@ -1,5 +1,5 @@
 {
-	"name": "app-template",
+	"name": "chatgpt-app-template",
 	"version": "0.0.0",
 	"private": true,
 	"workspaces": [
