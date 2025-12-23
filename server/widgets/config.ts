@@ -9,11 +9,6 @@ export const WIDGET_CONFIGS: WidgetConfig[] = [
 		rootElementId: 'reservation-root',
 		meta: {
 			prefersBorder: true,
-			domain: 'https://chatgpt.com',
-			csp: {
-				connect_domains: ['https://chatgpt.com'],
-				resource_domains: ['https://*.oaistatic.com'],
-			},
 		},
 	},
 ];

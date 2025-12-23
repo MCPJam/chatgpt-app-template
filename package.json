@@ -8,7 +8,7 @@
 	],
 	"scripts": {
 		"deploy": "wrangler deploy",
-		"build": "npm -w web run build",
+		"build": "npm -w web run build:all",
 		"dev": "wrangler dev",
 		"start": "wrangler dev",
 		"test": "vitest",
